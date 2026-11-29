@@ -22,7 +22,7 @@ Sistematizar los procedimientos de análisis estadístico para facilitar la inte
 6. Interpretación y conclusiones.
 
 ## Estado del proyecto
-En desarrollo.
+Finalizado. Se ha completado la organización del repositorio, la documentación metodológica, el análisis estadístico descriptivo y la representación gráfica de los resultados.
 
 ## Autor
 
